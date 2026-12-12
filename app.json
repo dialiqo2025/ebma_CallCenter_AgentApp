@@ -1,0 +1,72 @@
+{
+  "expo": {
+    "name": "ebma",
+    "slug": "talkify_agent_mobile",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "icon": "./assets/new-icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "ebma needs microphone access for inbound and outbound calls.",
+        "NSCameraUsageDescription": "ebma can use camera access for future video calling features.",
+        "UIBackgroundModes": [
+          "voip",
+          "remote-notification"
+        ]
+      },
+      "bundleIdentifier": "com.anonymous.talkify-agent-mobile"
+    },
+    "android": {
+      "versionCode": 2,
+      "adaptiveIcon": {
+        "backgroundColor": "#0B1330",
+        "foregroundImage": "./assets/new-android-icon-foreground.png",
+        "backgroundImage": "./assets/new-android-icon-background.png",
+        "monochromeImage": "./assets/new-android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "RECORD_AUDIO",
+        "MODIFY_AUDIO_SETTINGS",
+        "BLUETOOTH",
+        "BLUETOOTH_CONNECT",
+        "BLUETOOTH_SCAN",
+        "BLUETOOTH_ADMIN",
+        "POST_NOTIFICATIONS",
+        "FOREGROUND_SERVICE"
+      ],
+      "package": "com.anonymous.talkify_agent_mobile",
+      "googleServicesFile": "./google-services.json"
+    },
+    "web": {
+      "favicon": "./assets/new-favicon.png"
+    },
+    "plugins": [
+      "expo-dev-client",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/new-notification-icon.png",
+          "color": "#5B4FE9",
+          "defaultChannel": "ebma-calls-v2"
+        }
+      ],
+      "expo-font"
+    ],
+    "extra": {
+      "baseUrl": "https://callcenterapi.dialiqo.com",
+      "socketUrl": "https://callcenterapi.dialiqo.com",
+      "tenantDomain": "demo.dialiqo.com",
+      "wssUrl": "wss://callcenterapi.dialiqo.com:7443",
+      "sipDomain": "demo.dialiqo.com",
+      "stunUrls": [
+        "stun:stun.l.google.com:19302"
+      ],
+      "turnUrl": "",
+      "turnUsername": "",
+      "turnCredential": ""
+    }
+  }
+}

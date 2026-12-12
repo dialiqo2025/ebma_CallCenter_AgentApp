@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "110858136822",
+    "project_id": "talkify-agent-app",
+    "storage_bucket": "talkify-agent-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:110858136822:android:955ec2c003fa4617f0d0d7",
+        "android_client_info": {
+          "package_name": "com.anonymous.talkify_agent_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcO8KfE1_lICTn8XXbJRY2j920VWD5bbs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
